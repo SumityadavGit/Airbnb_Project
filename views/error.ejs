@@ -1,0 +1,10 @@
+<% layout("layouts/boilerplate") %>
+
+<div class="container mt-5">
+  <div class="alert alert-danger text-center">
+    <h2 class="mb-3">⚠️ Oops! Something went wrong</h2>
+    <p><strong>Status Code:</strong> <%= err.statusCode || 500 %></p>
+    <p><strong>Error Message:</strong> <%= err.message || "Unexpected Error Occurred." %></p>
+    <a href="/listings" class="btn btn-outline-dark mt-4">🔙 Go Back to Listings</a>
+  </div>
+</div>
